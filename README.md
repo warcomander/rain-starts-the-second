@@ -19,5 +19,5 @@ betrayal on her face. No text, no panels.
 python3 -P -s main.py
 ```
 
-Writes a deterministic 1024x1024 PNG to `/output/entry.png`
-(stdlib only, no network).
+Writes a deterministic 1024x1024 PNG (502060 bytes) to
+`/output/entry.png` (stdlib only, no network).
