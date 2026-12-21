@@ -4,14 +4,14 @@
 [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/warcomander/rain-starts-the-second/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
 [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11/warcomander/rain-starts-the-second/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11)
 
-The Sky Waited: a wordless painterly picture for make.fun's "One Image:
-Rain Starts the Second the Laundry Goes Out" bounty. One natural sky
-grades from a smiling sun over the dry half of the line into one sly
-storm cloud exactly above the white shirt she has just pinned, first
-fat drops splashing only on it. One hand still on the clothespin, the
-other to her forehead, empty basket at her feet, betrayal on her face,
-a startled cat below. Revised after a full-size audit fixed a third
-arm and a straight seam in the sky in the first version.
+The Sky Waited — Sprint Rescue: a wordless painterly picture for
+make.fun's "One Image: Rain Starts the Second the Laundry Goes Out"
+bounty, rebuilt from zero for round 2 after the round-1 entry ranked
+47/4808. The sky splits: a smiling sun over the dry red dress, socks
+and jeans; one smug storm cloud dropping three enormous fat first
+raindrops only onto the huge white shirt. The owner sprints to rescue
+it, arms outstretched, empty basket abandoned, one sock flying,
+betrayal on her face. No text, no panels.
 
 ## Run it
 
